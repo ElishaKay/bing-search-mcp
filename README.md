@@ -7,6 +7,10 @@ A Model Context Protocol (MCP) server for Microsoft Bing Search API integration,
 ![Bing Search MCP Server](assets/mcp_server_bing.png)
 
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/leehanchung-bing-search-mcp).
+
 ## Features
 
 - Web search for general information
